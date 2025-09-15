@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MorsR</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+    <meta name="description" content="CTF: Find the hidden message.">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container">
+            <h1>MorsR</h1>
+            <p class="tagline">Can you hear the dots and dashes?</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="card">
+            <h2>Challenge</h2>
+            <p>
+                There is a signal hidden somewhere in this site. Your task is to find it and
+                figure out what it says. Start with the obvious. Then, look a little deeper.
+            </p>
+            <div class="controls">
+                <label for="inputText">Try encoding a phrase to Morse:</label>
+                <div class="row">
+                    <input id="inputText" type="text" placeholder="type here...">
+                    <button id="encodeBtn">Encode</button>
+                    <button id="playBtn" title="Play Morse as audio">Play</button>
+                </div>
+                <pre id="output" class="output" aria-live="polite"></pre>
+            </div>
+        </section>
+
+        <section class="hint">
+            <details>
+                <summary>Need a nudge?</summary>
+                <p>Browsers tell you more than they show. Scripts often have stories to tell.</p>
+            </details>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container small">
+            <p>Built for practice. Be curious, be kind.</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
+
